@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  Operating in cooperation with a self-trained AI agent — architecture decisions are human, build execution is AI-assisted, every change is requires my approvement.
+  Operating in cooperation with a self-trained AI agent — architecture decisions are human, build execution is AI-assisted, every change requires my approvement.
 </p>
 
 ---
