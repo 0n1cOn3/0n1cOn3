@@ -57,7 +57,7 @@ Active blocklists for commercial spyware platforms — NSO Group/Pegasus, Intell
 - 📄 **GitHub Résumé:** [resume.github.io/?0n1cOn3](https://resume.github.io/?0n1cOn3)
 - 📀 **More projects:** [git.lainlounge.org/hx](https://git.lainlounge.org/hx) · [git.n64.cc/hx](https://git.n64.cc/hx)
 - ⚡ **Fun fact:** Build your house from stone and wood, go in and out peacefully! :D
-
+- 📄 **Im open for work! :-)** 
 ---
 
 <br clear="both">
